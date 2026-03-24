@@ -1,6 +1,7 @@
 import Header from "./components/Header"
 import Footer from "./components/Footer"
 import PetCard from "./components/PetCard"
+import Link from "next/link"
 
 function page() {
   return (
