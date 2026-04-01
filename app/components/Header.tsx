@@ -4,15 +4,24 @@ import Link from "next/link"
 
 export default function Header() {
   return (
-    <header style={{ padding: "1rem", background: "#f0f0f0" }}>
-      <h1>Pet Gallery</h1>
-      <p>Some very good pets</p>
-      <nav>
-        <Link href="/" style={{ marginRight: "1rem", color: "blue", textDecoration: "underline" }}>
+    <header style={{
+      padding: "1rem",
+      background: "#333",
+      color: "white",
+      display: "flex",
+      gap: "1rem"
+    }}>
+      <h2>Pet Gallery</h2>
+
+      <nav style={{ marginLeft: "auto" }}>
+        <Link href="/" style={{ marginRight: "1rem", color: "white" }}>
           Home
         </Link>
-        <Link href="./register" style={{ color: "blue", textDecoration: "underline" }}>
+        <Link href="/register" style={{ marginRight: "1rem", color: "white" }}>
           Register
+        </Link>
+        <Link href="/about" style={{ color: "white" }}>
+          About
         </Link>
       </nav>
     </header>

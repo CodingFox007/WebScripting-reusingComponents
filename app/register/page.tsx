@@ -28,9 +28,9 @@ export default function RegisterPage() {
   }
 
   return (
-    <div>
+    <div style={{ background: "#1a1a1a", minHeight: "100vh" }}>
       <Header />
-      <main style={{ maxWidth: "400px", margin: "2rem auto", fontFamily: "sans-serif" }}>
+      <main style={{ background: "#383838", maxWidth: "400px", margin: "2rem auto", fontFamily: "sans-serif" }}>
         <h1>Register</h1>
         <form onSubmit={handleSubmit}>
           <label>
